@@ -1,6 +1,6 @@
 Each builder class has to implement the following methods in order to be used in Monkey.
 
-## installConfig
+## #installConfig
 Installs a config in the project including its config files and resources.
 Parameters (which will be sent to from Monkey):
 
